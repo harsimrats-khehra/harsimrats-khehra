@@ -101,11 +101,33 @@ The idea I carry into engineering is simple: consistency matters more than appea
 
 Every repository, experiment, and contribution leaves a trace. This section is a snapshot of the work happening along the way — not a measure of mastery, but a record of consistency, curiosity, and progress.
 
-### The forge · Contributions & repositories
+### The forge · Projects & contributions
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=harsimrats-khehra&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Overview of repositories, commits, stars, and contribution activity">
+  <a href="https://github.com/harsimrats-khehra?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-252525?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories">
+  </a>
+  <a href="https://github.com/harsimrats-khehra?tab=overview&from=2026-01-01&to=2026-12-31">
+    <img src="https://img.shields.io/badge/VIEW-PROFILE%20ACTIVITY-454545?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub profile activity">
+  </a>
 </p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 / Building</strong><br><br>
+      Turning ideas into working software, learning through implementation, and improving projects one iteration at a time.<br><br>
+      <a href="https://github.com/harsimrats-khehra/Owl-Travels">OwlTravels</a><br>
+      <a href="https://github.com/harsimrats-khehra/SecureHTTPScope_0.1">DivyaDrishti</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 / Contributing</strong><br><br>
+      Exploring open-source codebases, understanding how teams collaborate, and working towards useful, maintainable contributions.<br><br>
+      <a href="https://github.com/harsimrats-khehra?tab=contributions">Contribution history</a><br>
+      <a href="https://github.com/harsimrats-khehra?tab=repositories">Public repositories</a>
+    </td>
+  </tr>
+</table>
 
 ### The craft · Languages in use
 
