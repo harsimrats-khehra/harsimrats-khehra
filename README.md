@@ -1,85 +1,51 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Harsimrat Singh Khehra</h1>
+<p align="center">
+  <img src="./hero.jpg" width="100%" alt="Steel sharpened in quiet hours. Harsimrat Singh Khehra, beside an ink drawing of a swordsman with hands pressed together.">
+</p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+I'm **Harsimrat**, a first-semester Computer Science Engineering student at IKGPTU, Kapurthala. I'm learning Java and systems design, and studying the Jenkins codebase with **GSoC 2027** as my goal.
 
-## 📌 About Me
-- 💡 <em>✏️ Computer Science & Engineering undergraduate focused on modern web architectures and software engineering.</em>
+## Master the fundamentals before chasing the frame
 
+I'd rather read a real production codebase than skim another tutorial. Running Jenkins locally, tracing its build pipeline and learning Java from the ground up is how I build engineering intuition, one commit at a time.
 
-## 📊 GitHub Stats & Trophies
+```console
+harsimrat@linux:~$ ./whoami.sh
+handle     @harsimrats-khehra
+degree     B.Tech CSE, semester 1
+focus      open-source CI/CD
+languages  Java, C++, Python
+```
+
+## Two disciplines I build by
+
+| Endurance | Persistence |
+| :---: | :---: |
+| <img src="./endurance.jpg" width="100%" alt="Ink portrait of a scarred swordsman."> | <img src="./persistence.jpg" width="100%" alt="A winged fighter standing on a heap of fallen figures."> |
+| Ship through the friction | Don't quit on a hard bug |
+
+## Current quest: Jenkins
+
+I've built Jenkins from source and run it locally. Next on the path:
+
+- [x] Build and run Jenkins locally
+- [ ] Understand extension points
+- [ ] Understand controller and agent communication
+- [ ] Get a first contribution merged
+- [ ] Apply to GSoC 2027
+
+Following along at [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins).
+
+## Arsenal
+
+| Area | Tools |
+| --- | --- |
+| Languages | ![Java](https://img.shields.io/badge/Java_21-211b2e?style=flat-square&logo=openjdk&logoColor=d3bbff) ![C](https://img.shields.io/badge/C-211b2e?style=flat-square&logo=c&logoColor=d3bbff) ![C++](https://img.shields.io/badge/C++-211b2e?style=flat-square&logo=cplusplus&logoColor=d3bbff) ![Python](https://img.shields.io/badge/Python-211b2e?style=flat-square&logo=python&logoColor=d3bbff) ![Bash](https://img.shields.io/badge/Bash-211b2e?style=flat-square&logo=gnubash&logoColor=d3bbff) |
+| Build and open source | ![Jenkins](https://img.shields.io/badge/Jenkins-211b2e?style=flat-square&logo=jenkins&logoColor=f0bf6a) ![Maven](https://img.shields.io/badge/Maven-211b2e?style=flat-square&logo=apachemaven&logoColor=f0bf6a) ![Git](https://img.shields.io/badge/Git-211b2e?style=flat-square&logo=git&logoColor=f0bf6a) ![Docker](https://img.shields.io/badge/Docker-211b2e?style=flat-square&logo=docker&logoColor=f0bf6a) |
+| Environment | ![Linux](https://img.shields.io/badge/Linux-211b2e?style=flat-square&logo=linux&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-211b2e?style=flat-square&logo=neovim&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-211b2e?style=flat-square&logo=intellijidea&logoColor=white) ![tmux](https://img.shields.io/badge/tmux-211b2e?style=flat-square&logo=tmux&logoColor=white) |
+
+---
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=harsimrats-khehra" alt="GitHub Stats" width="48%" />
-   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=harsimrats-khehra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Top Languages"
-  />
+  <i>Think little of your ego and deeply about the world.</i><br>
+  <sub>After Miyamoto Musashi</sub>
 </p>
-
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="70" alt="Pull Shark"/>
-  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="70" alt="Quickdraw"/>
-  <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="70" alt="YOLO"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/harsimrats-khehra?tab=achievements">
-    View GitHub Achievements
-  </a>
-</p>
-
-
-
-
-## 🛠️ Languages & Tools
-
-### 💻 Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,js" />
-</p>
-
-### 🎨 Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
-</p>
-
-### ⚙️ Backend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring" />
-</p>
-<sub>Currently exploring Spring Boot</sub>
-
-### 🗄️ Database
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,firebase" />
-</p>
-
-### ☁️ DevOps & Cloud
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws" />
-</p>
-<sub>Currently exploring Docker, Kubernetes and AWS</sub>
-
-### 🔧 Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
-</p>
-
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/harsimrat-singh-khehra-6313a1424/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:khehraharsimrat@gmail.com" target="khehraharsimrat@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Harsimrat Singh Khehra ·</p>
