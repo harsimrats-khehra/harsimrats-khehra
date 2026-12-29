@@ -100,8 +100,8 @@ The idea I carry into engineering is simple: consistency matters more than appea
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harsimrats-khehra&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsimrats-khehra&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=harsimrats-khehra&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub statistics">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harsimrats-khehra&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=harsimrats-khehra&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
@@ -116,7 +116,7 @@ I'm happy to connect with people interested in Java, backend development, open s
 
 - **Email:** [khehraharsimrat@gmail.com](mailto:khehraharsimrat@gmail.com)
 - **GitHub:** [@harsimrats-khehra](https://github.com/harsimrats-khehra)
-- **LinkedIn:** Add your profile when ready.
+- **LinkedIn:** [harsimrat-singh-khehra](https://www.linkedin.com/in/harsimrat-singh-khehra-6313a1424/)
 
 ---
 
