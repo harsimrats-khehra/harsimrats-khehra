@@ -2,7 +2,7 @@
   <img src="https://images.openai.com/static-rsc-4/XlaHixgI0mDA9Otfs_RB1p2MzgU4tooX2xEHYo-t9BL2VCCsI1uJufiSrJHq6YwvnikM0sDxr7YHEKk7m0tdQ2NiDtkv8JclJGz86y8K1ZV70PdS2KjZh2ST6rRO-aNHCbn4qnU6XrZWHWLDxNgrdiahyJfviqmdidIzc_mxdLpCqIV3Leh4Il8WAMl_txyL?purpose=fullsize" width="72%" alt="Guts beneath an eclipse, rendered in stark black-and-white manga art.">
 </p>
 
-<h1 align="center">HARSIMRAT KHEHRA</h1>
+<h1 align="center">HARSIMRAT SINGH KHEHRA</h1>
 <p align="center">
   <b>Computer Science Undergraduate · Java · Backend Engineering · Open Source</b>
 </p>
