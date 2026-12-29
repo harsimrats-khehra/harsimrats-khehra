@@ -90,7 +90,7 @@ A computer-vision project using YOLO11m for waste detection across 44 classes.
 ### Beyond the terminal
 
 <p align="center">
-  <img src="https://images.openai.com/static-rsc-4/9I7SsUt0ncmzi7GsPJ_uvNfc79Utx-iuEBwK3yraGHbOBEn3cDG4UGrYxlHk1MIjXuUZLAAudP4LHSH00ceTNE8S4duxGjxws0zyjC4-BOWM-l0mG2qVN8z-ylLUPjXTOg1-O5USgiY6oOxW6zLSHn3VT_luKhGPpL7ph0bdWCQ0yVdBRBCEseDYg0q9gjSe?purpose=fullsize" width="72%" alt="A lone swordsman walking through a windswept field in monochrome manga art.">
+  <img src="https://images.openai.com/static-rsc-4/9I7SsUt0ncmzi7GsPJ_uvNfc79Utx-iuEBwK3yraGHbOBEn3cDG4UGrYxlHk1MIjXuUZLAAudP4LHSH00ceTNE8S4duxGjxws0zyjC4-BOWM-l0mG2qVN8z-ylLUPjXTOg1-O5USgiY6oOxW6zLSHn3VT_luKhGPpL7ph0bdWCQ0yVdBRBCEseDYg0q9gjSe?purpose=fullsize" width="48%" alt="A lone swordsman walking through a windswept field in monochrome manga art.">
 </p>
 
 Stories like **Berserk** and **Vagabond** resonate with me for their reflections on endurance, discipline, growth, and the long process of mastering a craft.
