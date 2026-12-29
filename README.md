@@ -97,18 +97,34 @@ Stories like **Berserk** and **Vagabond** resonate with me for their reflections
 
 The idea I carry into engineering is simple: consistency matters more than appearances, and difficult work is where understanding is earned.
 
-## GitHub activity
+## The trail so far
+
+Every repository, experiment, and contribution leaves a trace. This section is a snapshot of the work happening along the way — not a measure of mastery, but a record of consistency, curiosity, and progress.
+
+### The forge · Contributions & repositories
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=harsimrats-khehra&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub statistics">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harsimrats-khehra&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=harsimrats-khehra&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Overview of repositories, commits, stars, and contribution activity">
+</p>
+
+### The craft · Languages in use
+
+The language breakdown reflects what appears across my public repositories. It changes as I experiment, build projects, and explore new areas.
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=harsimrats-khehra&layout=compact&theme=github_dark&hide_border=true" alt="Programming languages represented in public repositories">
+</p>
+
+### The rhythm · Consistency over time
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=harsimrats-khehra&theme=github-dark-blue&hide_border=true" alt="Contribution streak and consistency over time">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=harsimrats-khehra&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harsimrats-khehra&theme=github-compact&hide_border=true" width="100%" alt="Contribution activity over time">
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harsimrats-khehra&theme=github-compact&hide_border=true" width="100%" alt="GitHub contribution activity graph">
-</p>
+
+<sub>These visualizations are generated from GitHub activity and may take time to refresh. Language statistics indicate repository composition, not proficiency.</sub>
 
 ## Let's connect
 
