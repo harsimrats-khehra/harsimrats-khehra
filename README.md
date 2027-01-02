@@ -4,7 +4,7 @@
 
 <h1 align="center">HARSIMRAT SINGH KHEHRA</h1>
 <p align="center">
-  <b>Computer Science Undergraduate · Java · Backend Engineering · Open Source</b>
+  <b>Computer Science Undergraduate · Software Engineering · Full-Stack · AI & Computer Vision · Open Source</b>
 </p>
 <p align="center">
   <i>Build with intent. Learn through the difficult parts. Keep moving.</i>
@@ -22,7 +22,7 @@
 
 I'm a Computer Science Engineering undergraduate at **IKGPTU, Kapurthala**, focused on becoming a capable software engineer through fundamentals, practical projects, and real-world code.
 
-My current direction is **Java and backend engineering**. I enjoy understanding how systems work beneath the surface: how code is structured, how components communicate, how build pipelines operate, and how maintainable software is developed.
+I'm interested in **software engineering across multiple areas** — from backend systems and full-stack web applications to Android, AI-assisted tools, computer vision, and security. I enjoy connecting these areas to build complete, useful products: designing an interface, implementing the logic behind it, integrating services, and understanding how the whole system behaves.
 
 I prefer learning by doing: reading source code, running projects locally, tracing behaviour, debugging, and improving one step at a time.
 
@@ -30,18 +30,19 @@ I prefer learning by doing: reading source code, running projects locally, traci
 harsimrat@github:~$ ./whoami.sh
 degree      B.Tech Computer Science & Engineering
 institution IKGPTU, Kapurthala
-focus       Java · Backend Engineering · Open Source
-currently   Multithreading · Open Source
+interests   Software Engineering · Full-Stack · AI / Computer Vision · Security
+foundations Java · Systems · Web · Mobile · Open Source
+currently   Multithreading · Project development · Open Source
 goal        Become a strong, thoughtful software engineer
 ```
 
 ## Current path: fundamentals first
 
-- Strengthening **Core Java**, object-oriented programming, and collections.
-- Learning **multithreading and concurrency** through hands-on implementation.
-- Building backend development foundations, with **Spring Boot** as a direction of study.
-- Exploring real production codebases and collaborative open-source workflows.
-- Working on open source: learning how established projects are structured, how to collaborate effectively, and how to make useful contributions.
+- Strengthening **Core Java**, object-oriented programming, and **multithreading/concurrency**.
+- Building across the stack with **JavaScript, React, APIs, and Firebase**.
+- Exploring **AI and computer vision**, including model-based classification and detection projects.
+- Working on **Android and mobile security**, alongside web-based companion tools.
+- Exploring cloud, containers, CI/CD, and collaborative open-source workflows.
 
 ## Open source
 
@@ -49,7 +50,7 @@ I'm actively exploring open-source development and learning how to contribute to
 
 ## Projects & experiments
 
-A selection of things I've worked on or explored. Each project is part of learning how to turn concepts into working software.
+A cross-section of my work across web development, mobile security, computer vision, developer tooling, and interactive experiences. These projects reflect my curiosity across the software stack, not a single specialisation.
 
 ### OwlTravels
 A travel-focused web application built with React and Firebase, including Google sign-in.
@@ -64,17 +65,34 @@ An Android-first mobile security project focused on HTTPS posture assessment, ne
 ### Clean & Earn
 A computer-vision project using YOLO11m for waste detection across 44 classes.
 
-[Browse my repositories →](https://github.com/harsimrats-khehra?tab=repositories)
+### Crop AI
+An applied machine-learning project combining crop classification with guava quality grading.
+
+[Repository →](https://github.com/harsimrats-khehra/Crop-AI)
+
+### Hydra-Git
+An exploration of developer-agent workflows using isolated Git worktrees and local LLMs.
+
+[Repository →](https://github.com/harsimrats-khehra/hydra-git-skill)
+
+### DevWorld
+An interactive, pixel-art RPG portfolio built to experiment with creative frontend engineering, animation, and scroll-driven interaction.
+
+[Repository →](https://github.com/harsimrats-khehra/DevWorld)
+
+[Browse all repositories →](https://github.com/harsimrats-khehra?tab=repositories)
 
 ## Arsenal
 
 | Area | Technologies and tools |
 | --- | --- |
-| Languages | Java · C · C++ · Python · Bash |
-| Backend / APIs | Spring Boot (learning) · FastAPI · REST APIs |
-| Build & collaboration | Git · GitHub · Maven |
+| Languages | Java · Python · JavaScript · C · C++ · Bash |
+| Web & UI | React · HTML · CSS · Tailwind CSS |
+| Backend & APIs | Spring Boot (learning) · FastAPI · REST APIs |
+| Mobile & cloud services | Android · Firebase · AWS (exploring) |
+| AI & data | Computer vision · Machine learning · YOLO |
+| Tools & infrastructure | Git · GitHub · Maven · Docker · Kubernetes · CI/CD |
 | Development environment | Linux · IntelliJ IDEA · Neovim · tmux |
-| Exploring | Concurrency · CI/CD · Data Structures & Algorithms · Backend architecture |
 
 <sub>Tools listed here reflect a mix of hands-on use and active learning; they do not imply equal proficiency in every technology.</sub>
 
@@ -150,7 +168,7 @@ The language breakdown reflects what appears across my public repositories. It c
 
 ## Let's connect
 
-I'm happy to connect with people interested in Java, backend development, open source, and building useful software.
+I'm happy to connect with people interested in software engineering, full-stack and web development, AI and computer vision, mobile apps, security, open source, and building useful software.
 
 - **Email:** [khehraharsimrat@gmail.com](mailto:khehraharsimrat@gmail.com)
 - **GitHub:** [@harsimrats-khehra](https://github.com/harsimrats-khehra)
